@@ -52,5 +52,3 @@ i18n.merge_file(
     install: true,
     install_dir: get_option('prefix') / get_option('datadir') / 'applications',
 )
-
-install_man('xfce4-mixer.1')
