@@ -21,19 +21,19 @@ msgstr ""
 #. Add menu item for muting
 #: panel-plugin/xfce-mixer-plugin.c:301
 msgid "Mu_te"
-msgstr "Дыб_ысты басу"
+msgstr "Дыб_ысты сөндіру"
 
 #. Add menu item for running the user-defined command
 #: panel-plugin/xfce-mixer-plugin.c:307
 msgid "Run Audio Mi_xer"
-msgstr "Аудио м_иксерін жөнелту"
+msgstr "Аудио м_иксерін іске қосу"
 
 #: panel-plugin/xfce-mixer-plugin.c:575
 #: xfce4-mixer/xfce-mixer-application.c:157
 msgid ""
 "GStreamer was unable to detect any sound devices. Some sound system specific"
 " GStreamer packages may be missing. It may also be a permissions problem."
-msgstr "GStreamer бірде-бір дыбыстық картаны таба алмаған. Дыбыстық жүйеге тән кейбір GStreamer дестелері жоқ болып тұрған мүмкін. Сонымен қатар, бұл рұқсат мәселесі болуы мүмкін."
+msgstr "GStreamer бірде-бір дыбыс картасын таба алмады. Дыбыс жүйесіне қажетті кейбір GStreamer дестелері орнатылмаған немесе қол жеткізуге рұқсат берілмеген болуы мүмкін."
 
 #: panel-plugin/xfce-mixer-plugin.c:949
 msgid "No command defined"
@@ -46,7 +46,7 @@ msgid ""
 "Could not execute the command \"%s\". Ensure that either the location of the"
 " command is included in the PATH environment variable or that you are "
 "providing the full path to the command."
-msgstr "\"%s\" командасын орындау мүмкін емес. Осы команданың орналасқан орны қоршамыңыздың PATH айнымалысында бар екеніне не осы командаға толық жолды көрсеткеніңізге көз жеткізіңіз."
+msgstr "«%s» командасын орындау мүмкін емес. Команда орналасқан бума қоршамның PATH айнымалысында бар екенін тексеріңіз немесе команданың толық жолын көрсетіңіз."
 
 #: panel-plugin/xfce-plugin-dialog.c:141
 msgid "Audio Mixer Plugin"
@@ -59,7 +59,7 @@ msgstr "_Жабу"
 
 #: panel-plugin/xfce-plugin-dialog.c:154 xfce4-mixer/xfce-mixer-window.c:182
 msgid "Sound _card:"
-msgstr "Дыбыстық карта_сы:"
+msgstr "Дыбыс карта_сы:"
 
 #: panel-plugin/xfce-plugin-dialog.c:164
 msgid "Mixer _track:"
@@ -67,12 +67,12 @@ msgstr "Миксер _трегі:"
 
 #: panel-plugin/xfce-volume-button.c:831
 msgid "No valid device and/or element."
-msgstr "Дұрыс құрылғы және/не элемент жоқ."
+msgstr "Жарамды құрылғы немесе басқару элементі жоқ."
 
 #: panel-plugin/xfce-volume-button.c:836
 #, c-format
 msgid "%s: muted"
-msgstr "%s: дыбыс басылған"
+msgstr "%s: дыбыс сөндірулі"
 
 #: panel-plugin/xfce-volume-button.c:838
 #, c-format
@@ -97,7 +97,7 @@ msgstr "Карта"
 
 #: libxfce4mixer/pulse/pulse-mixer.c:993
 msgid "Pulse Audio Volume Control"
-msgstr "Pulse Audio дыбыс деңгейін басқару"
+msgstr "PulseAudio дыбыс деңгейін басқару"
 
 #: libxfce4mixer/sndio/sndio-mixer.c:386
 msgid "Sndio Volume Control"
@@ -105,11 +105,11 @@ msgstr "Sndio дыбыс деңгейін басқару"
 
 #: xfce4-mixer/xfce-mixer-application.c:73
 msgid "Enable debugging output"
-msgstr "Шығыста жөндеу ақпаратын көрсету"
+msgstr "Жөндеу ақпаратын шығару"
 
 #: xfce4-mixer/xfce-mixer-application.c:74
 msgid "Show version and exit"
-msgstr "Нұсқа ақпаратын көрсету мен шығу"
+msgstr "Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: xfce4-mixer/xfce-mixer-container.c:214
 msgid "_Playback"
@@ -117,7 +117,7 @@ msgstr "О_йнату"
 
 #: xfce4-mixer/xfce-mixer-container.c:214
 msgid "C_apture"
-msgstr "Ұс_тау"
+msgstr "Жа_зу"
 
 #: xfce4-mixer/xfce-mixer-container.c:214
 msgid "S_witches"
@@ -139,16 +139,16 @@ msgstr "<span weight=\"bold\" size=\"larger\">Көрінетін басқару 
 msgid ""
 "In order to toggle the visibility of mixer controls, open the <b>\"Select "
 "Controls\"</b> dialog."
-msgstr "Миксердің басқарушы элементтерін көрсету/жасыру үшін,<b>\"Арналарды таңдау\"</b> терезесін ашыңыз."
+msgstr "Миксердің басқару элементтерін көрсету немесе жасыру үшін <b>«Басқару элементтерін таңдау»</b> сұхбат терезесін ашыңыз."
 
 #: xfce4-mixer/xfce-mixer-controls-dialog.c:111
 msgid "Select Controls"
-msgstr "Арналарды таңдау"
+msgstr "Басқару элементтерін таңдау"
 
 #: xfce4-mixer/xfce-mixer-track.c:242
 #, c-format
 msgid "Volume of channel %d on %s"
-msgstr "%d арнасының дыбыс деңгейі, %s ішінде"
+msgstr "%d-арнаның дыбыс деңгейі (%s)"
 
 #. Lock button
 #: xfce4-mixer/xfce-mixer-track.c:279
@@ -159,20 +159,20 @@ msgstr "%s арналарын өзара байланыстыру"
 #: xfce4-mixer/xfce-mixer-track.c:323
 #, c-format
 msgid "Mute/unmute %s"
-msgstr "%s дыбысын басу/іске қосу"
+msgstr "%s дыбысын сөндіру/іске қосу"
 
 #: xfce4-mixer/xfce-mixer-track.c:343
 #, c-format
 msgid "Enable/disable audible input from %s in output"
-msgstr "Шығыста %s кірісін сөндіру/іске қосу"
+msgstr "%s кірісінен келетін дыбысты шығыста іске қосу/сөндіру"
 
 #: xfce4-mixer/xfce-mixer-window.c:210
 msgid "_Select Controls..."
-msgstr "_Арналарды таңдау..."
+msgstr "_Басқару элементтерін таңдау..."
 
 #: xfce4-mixer/xfce-mixer-window.c:218
 msgid "_About"
-msgstr "Осы т_уралы"
+msgstr "Бағдарлама т_уралы"
 
 #: xfce4-mixer/xfce-mixer-window.c:225
 msgid "_Quit"
