@@ -63,14 +63,9 @@ gst_mixer_track_finalize (GObject *self)
 
   track = GST_MIXER_TRACK(self);
 
-  if (track->label)
-    g_free(track->label);
-
-  if (track->untranslated_label)
-    g_free(track->untranslated_label);
-
-  if (track->volumes)
-    g_free(track->volumes);
+  g_free(track->label);
+  g_free(track->untranslated_label);
+  g_free(track->volumes);
 
   G_OBJECT_CLASS (gst_mixer_track_parent_class)->finalize (self);
 }
