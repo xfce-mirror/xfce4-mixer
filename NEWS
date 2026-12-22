@@ -1,3 +1,34 @@
+4.20.1 (2026-12-22)
+======
+- Rename po/POTFILES.in to po/POTFILES
+- gobject-linter: Fix unnecessary_null_check
+- Remove man page
+- Update README.md content
+- I18n: Update po/LINGUAS list
+- Remove G_GNUC_CONST
+- cppcheck: Fix unsignedLessThanZero
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix redundantInitialization
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix use_clear_functions
+- build: Bump min required versions
+- build: Replace wrong define guard with libxfce4ui version check
+- Add missing chain up to parent class
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- Stop using xfce_panel_plugin_(block|unblock)_menu
+- Remove autotools build
+- Use proper GUnixFDSourceFunc type for UNIX fd watch source
+- Translation Updates:
+  Czech, Dutch, French, Georgian, Indonesian, Italian, Kazakh, Lao,
+  Latvian, Occitan (post 1500), Polish, Portuguese (Brazil), Russian,
+  Slovak, Thai, Uyghur, Vietnamese
+
 4.20.0 (2025-05-21)
 ======
 Meson has been added as a build system in this release, and the
