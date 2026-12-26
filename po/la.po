@@ -1,0 +1,178 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-mixer package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-05-10 12:48+0200\n"
+"PO-Revision-Date: 2013-07-03 18:38+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-apps/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Add menu item for muting
+#: panel-plugin/xfce-mixer-plugin.c:301
+msgid "Mu_te"
+msgstr "Silentiu_m impōne"
+
+#. Add menu item for running the user-defined command
+#: panel-plugin/xfce-mixer-plugin.c:307
+msgid "Run Audio Mi_xer"
+msgstr "E_xsequere moderātōrem sonōrum"
+
+#: panel-plugin/xfce-mixer-plugin.c:575
+#: xfce4-mixer/xfce-mixer-application.c:157
+msgid ""
+"GStreamer was unable to detect any sound devices. Some sound system specific"
+" GStreamer packages may be missing. It may also be a permissions problem."
+msgstr "GStreamer nūllum apparātum sonī invenīre potuit. Fortasse dēsunt nōnnūllī fasciculī GStreamer prō systēmate sonī adhibitō. Fortasse etiam permissiōnēs necessāriae dēsunt."
+
+#: panel-plugin/xfce-mixer-plugin.c:949
+msgid "No command defined"
+msgstr "Nūllum iussum cōnstitūtum est"
+
+#. Generate error message and insert the current command
+#: panel-plugin/xfce-mixer-plugin.c:957
+#, c-format
+msgid ""
+"Could not execute the command \"%s\". Ensure that either the location of the"
+" command is included in the PATH environment variable or that you are "
+"providing the full path to the command."
+msgstr "Iussum \"%s\" exsequī nōn potuimus. Fac ut dīrēctōrium iussī in variābilī ambitūs PATH sit, aut praebē iter plēnum ad iussum."
+
+#: panel-plugin/xfce-plugin-dialog.c:141
+msgid "Audio Mixer Plugin"
+msgstr "Īnsertum moderātōris sonōrum"
+
+#: panel-plugin/xfce-plugin-dialog.c:143
+#: xfce4-mixer/xfce-mixer-controls-dialog.c:113
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/xfce-plugin-dialog.c:154 xfce4-mixer/xfce-mixer-window.c:182
+msgid "Sound _card:"
+msgstr "_Tabella sonī:"
+
+#: panel-plugin/xfce-plugin-dialog.c:164
+msgid "Mixer _track:"
+msgstr "Moderāmen _sonī:"
+
+#: panel-plugin/xfce-volume-button.c:831
+msgid "No valid device and/or element."
+msgstr "Apparātus vel elementum deest vel nōn valet."
+
+#: panel-plugin/xfce-volume-button.c:836
+#, c-format
+msgid "%s: muted"
+msgstr "%s: silentium impositum"
+
+#: panel-plugin/xfce-volume-button.c:838
+#, c-format
+msgid "%s: %i%%"
+msgstr "%s: %i%%"
+
+#. Set application name
+#: panel-plugin/mixer.desktop.in:4 xfce4-mixer/main.c:45
+#: xfce4-mixer/xfce-mixer-window.c:163 xfce4-mixer/xfce-mixer-window.c:480
+#: xfce4-mixer/xfce-mixer-window.c:494 xfce4-mixer/xfce4-mixer.desktop.in:4
+msgid "Audio Mixer"
+msgstr "Moderātor sonōrum"
+
+#: panel-plugin/mixer.desktop.in:5 xfce4-mixer/xfce-mixer-window.c:438
+#: xfce4-mixer/xfce4-mixer.desktop.in:5
+msgid "Adjust volume levels"
+msgstr "Mūtā magnitūdinem sonī"
+
+#: libxfce4mixer/pulse/pulse-mixer.c:881 libxfce4mixer/pulse/pulse-mixer.c:930
+msgid "Card"
+msgstr "Tabella"
+
+#: libxfce4mixer/pulse/pulse-mixer.c:993
+msgid "Pulse Audio Volume Control"
+msgstr "Moderātor sonī PulseAudio"
+
+#: libxfce4mixer/sndio/sndio-mixer.c:386
+msgid "Sndio Volume Control"
+msgstr "Moderātor sonī Sndio"
+
+#: xfce4-mixer/xfce-mixer-application.c:73
+msgid "Enable debugging output"
+msgstr "Adhibe nūntiōs ad errōrēs investīgandōs"
+
+#: xfce4-mixer/xfce-mixer-application.c:74
+msgid "Show version and exit"
+msgstr "Ostende versiōnem et exī"
+
+#: xfce4-mixer/xfce-mixer-container.c:214
+msgid "_Playback"
+msgstr "Ē_gressus sonī"
+
+#: xfce4-mixer/xfce-mixer-container.c:214
+msgid "C_apture"
+msgstr "_Ingressus sonī"
+
+#: xfce4-mixer/xfce-mixer-container.c:214
+msgid "S_witches"
+msgstr "_Commūtātōrēs"
+
+#: xfce4-mixer/xfce-mixer-container.c:214
+msgid "_Options"
+msgstr "_Optiōnēs"
+
+#: xfce4-mixer/xfce-mixer-container.c:467
+msgid "No controls visible"
+msgstr "Nūlla moderāmina ostenduntur"
+
+#: xfce4-mixer/xfce-mixer-container.c:476
+msgid "<span weight=\"bold\" size=\"larger\">No controls visible</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Nūlla moderāmina ostenduntur</span>"
+
+#: xfce4-mixer/xfce-mixer-container.c:482
+msgid ""
+"In order to toggle the visibility of mixer controls, open the <b>\"Select "
+"Controls\"</b> dialog."
+msgstr "Ut moderāmina ostendās aut cēlēs, aperī dialogum <b>\"Sēlige moderāmina\"</b>."
+
+#: xfce4-mixer/xfce-mixer-controls-dialog.c:111
+msgid "Select Controls"
+msgstr "Sēlige moderāmina"
+
+#: xfce4-mixer/xfce-mixer-track.c:242
+#, c-format
+msgid "Volume of channel %d on %s"
+msgstr "Magnitūdō sonī canālis %d in %s"
+
+#. Lock button
+#: xfce4-mixer/xfce-mixer-track.c:279
+#, c-format
+msgid "Lock channels for %s together"
+msgstr "Coniunge canālēs moderāminis %s"
+
+#: xfce4-mixer/xfce-mixer-track.c:323
+#, c-format
+msgid "Mute/unmute %s"
+msgstr "%s: silentium impōne aut tolle"
+
+#: xfce4-mixer/xfce-mixer-track.c:343
+#, c-format
+msgid "Enable/disable audible input from %s in output"
+msgstr "Permitte aut prohibē sonum ex %s in ēgressū"
+
+#: xfce4-mixer/xfce-mixer-window.c:210
+msgid "_Select Controls..."
+msgstr "_Sēlige moderāmina..."
+
+#: xfce4-mixer/xfce-mixer-window.c:218
+msgid "_About"
+msgstr "_Dē"
+
+#: xfce4-mixer/xfce-mixer-window.c:225
+msgid "_Quit"
+msgstr "_Exī"
